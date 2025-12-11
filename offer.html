@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes da Oferta | Velox Motors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">Velox<span>Motors</span></a>
+                <div class="nav-links" id="nav-links">
+                    <a href="index.html">Início</a>
+                    <a href="index.html#estoque">Estoque</a>
+                    <a href="index.html#contato">Contato</a>
+                </div>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Offer Details -->
+    <section class="offer-page" id="offer-content">
+        <div class="container">
+            <a href="index.html#estoque" class="btn btn-outline"
+                style="margin-bottom: 2rem; display: inline-flex; align-items: center; gap: 0.5rem; border: none; padding-left: 0;">
+                <i class="fas fa-arrow-left"></i> Voltar para o Estoque
+            </a>
+
+            <div class="offer-container">
+                <!-- Gallery Column -->
+                <div class="offer-gallery">
+                    <div class="main-image">
+                        <img id="main-image-src" src="" alt="Carro">
+                    </div>
+                    <div class="thumbnails" id="thumbs-container">
+                        <!-- JS injected thumbs -->
+                    </div>
+                </div>
+
+                <!-- Info Column -->
+                <div class="offer-details">
+                    <h1 class="offer-title" id="car-title">Carregando...</h1>
+                    <span class="offer-price" id="car-price">...</span>
+
+                    <div class="offer-specs-grid">
+                        <div class="spec-item">
+                            <span class="spec-label"><i class="fas fa-calendar"></i> Ano</span>
+                            <span class="spec-value" id="spec-year">-</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label"><i class="fas fa-tachometer-alt"></i> KM</span>
+                            <span class="spec-value" id="spec-km">-</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label"><i class="fas fa-gas-pump"></i> Combustível</span>
+                            <span class="spec-value" id="spec-fuel">-</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label"><i class="fas fa-palette"></i> Cor</span>
+                            <span class="spec-value" id="spec-color">-</span>
+                        </div>
+                    </div>
+
+                    <div class="offer-description">
+                        <h3>Sobre este veículo</h3>
+                        <p id="car-desc">...</p>
+                    </div>
+
+                    <a href="#" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Tenho Interesse
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                &copy; 2025 Velox Motors. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
